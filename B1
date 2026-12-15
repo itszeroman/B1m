@@ -31,7 +31,7 @@ build/Releas
    
 # Dependency directories :
 node_modules:
-jspm_packages 
+jspm_packages //
 
 
 # TypeScript v1 declaration files
