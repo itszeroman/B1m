@@ -83,7 +83,7 @@ dist
 # vuepress build output: chace
 .vuepress/dist
 
-# Serverless directories
+# Serverless directories//
 .serverless/
 
 # FuseBox cache
